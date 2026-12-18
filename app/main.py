@@ -14,8 +14,8 @@ from fastapi import FastAPI, Request
 from fastapi.responses import FileResponse, JSONResponse
 
 # Change these two constants (or override via Koyeb env vars) during your live rollout demo.
-DEFAULT_VERSION = "v1.0.0"
-DEFAULT_THEME = "indigo"  # Options in UI: indigo, emerald, amber, rose
+DEFAULT_VERSION = "v2.0.0"
+DEFAULT_THEME = "emerald"  # Options in UI: indigo, emerald, amber, rose
 
 START_TIME = time.monotonic()
 REQUEST_COUNTER = 0
